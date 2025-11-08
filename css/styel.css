@@ -1,0 +1,90 @@
+.one{
+    background-image: url(../img/banner.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 100vh;
+    background-color: black;
+    overflow: hidden;
+   
+}
+.navbar{
+    background-color: rgb(30, 32, 43);
+}
+.inp{
+    width: 750px;
+}
+.fa-brands{
+    width: 50px;
+    background-color: black;
+    height: 50px;
+    padding-top: 12px;
+    border-radius: 50%;
+}
+.icons{
+    margin-left: 200px;
+    margin-top: 35px;
+}
+.sty{
+    border: 2px solid blue;
+   
+}
+.nav-link{
+    color: white;
+    margin: 0 15px;
+}
+.btn{
+        position: absolute;
+    top: 30px;
+    right: 20px;
+    width: 85px;
+    height: 40px;
+    
+}
+.form-control{
+    height: 50px;
+}
+.two{
+    width: 33.3%;
+    background-color: rgb(50, 53, 68);
+    height: 500px;
+    color: white;
+}
+.zero{
+    width: 33.3%;
+    background-color: rgb(50, 53, 68);
+    height: 500px;
+    color: white;
+}
+.three{
+    width: 33.3%;
+    background-color: rgb(38, 41, 54);
+    height: 500px;
+    color: white;
+}
+.h{
+     padding: 0 9px;
+   padding-top: 3px;
+   background-color: rgb(34, 37, 48);
+   color: white;
+}
+.hh{
+    color: white;
+    padding: 0 9px;
+   padding-top: 3px;
+   background-color: rgb(45, 48, 61);
+}
+.logo img{
+     padding-right: 13px;
+    height: 60px;
+    width: 94px;
+}
+.imeg p{
+    margin: 0;
+    font-size: .714em;
+    color: white;
+}
+.set{
+    font-size: 1.14em;
+    margin-bottom: 0;
+    color: white;
+}

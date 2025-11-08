@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/1cf33923f0.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/styel.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid m-5 ">
+            <a class="navbar-brand logo d-flex  ms-5 mx-5" href="#">
+                <img src="./img/logo@2x.png" alt="">
+                <div class="imeg ">
+                    <h1 class="set">weather</h1>
+                    <p>talgen goes here</p>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mx-5 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link sty rounded-pill text-info" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">live cameras</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">photos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">contact</a>
+                    </li>
+
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    <div class="one">
+        <div class="container">
+            <div class="mb-3 ">
+                <div class="position-relative">
+                    <label for="text" class="form-label"></label>
+                    <input type="text" class="form-control rounded-pill search " placeholder="Find your location ...">
+                    <button type="submit" class="btn btn-primary rounded-pill">find</button>
+                </div>
+
+            </div>
+            <div class="row ">
+                <div class=" d-flex ">
+                    <div class="two rounded-start-4 ">
+                        <div class="d-flex hh justify-content-between rounded-top-4">
+                            <p id="day"></p>
+                            <p id="date"></p>
+                        </div>
+                        <div class="ps-5">
+                            <h5 class="city my-5"></h5>
+                            <h1 class="my-5 todayTemp ">17</h1>
+                            <img src="./img/logo@2x.png" class="todayIcon" alt="">
+                            <p class="mt-4 todayCondition text-info">ss</p>
+                        </div>
+                    </div>
+                    <div class="three ">
+                        <div class="d-flex h justify-content-center ">
+                            <p id="daay2"></p>
+                        </div>
+                        <div class="d-flex flex-column justify-content-center align-items-center pt-5">
+                            <img src="./img/logo@2x.png" id="icon2" alt="">
+                            <h1 id="Tempt2"></h1>
+                            <p id="mine2"></p>
+                            <h6 id="condition2" class="text-info">ll</h6>
+                        </div>
+                    </div>
+                    <div class=" zero">
+                        <div class="d-flex hh justify-content-center rounded-end-4 ">
+                            <p id="daay3">ahmed</p>
+                        </div>
+                        <div class="d-flex flex-column justify-content-center align-items-center pt-5 ">
+                            <img src="./img/logo@2x.png" id="icon3" alt="">
+                            <h1 id="Tempt3">11</h1>
+                            <p id="mine3">10</p>
+                            <h6 id="condition3" class="text-info">ll</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bg-dark">
+        <div class="container">
+            <div class="d-flex">
+                <div class="position-relative inp ">
+                    <label for="text" class="form-label"></label>
+                    <input type="text" class="form-control rounded-pill search bg-secondary" placeholder="Enter your email to subscribe ...">
+                    <button type="submit" class="btn btn-primary rounded-pill">subscribe</button>
+
+                </div>
+                <div class="icons">
+                    <i class="fa-brands fa-facebook-f fs-4 mx-1 text-info rounded-circle"></i>
+                    <i class="fa-brands fa-twitter fs-4 mx-1 text-info"></i>
+                    <i class="fa-brands fa-google-plus-g fs-4 mx-1 text-info"></i>
+                    <i class="fa-brands fa-pinterest fs-4 mx-1 text-info"></i>
+                </div>
+            </div>
+            <p class="text-light m-0 pb-5 pt-2"> Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+        </div>
+
+
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
